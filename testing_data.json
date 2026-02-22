@@ -1,0 +1,49 @@
+[
+  {
+    "model": "testing.subject",
+    "pk": 1,
+    "fields": { "name": "История Казахстана", "slug": "history-kz", "exam_time": 45 }
+  },
+  { "model": "testing.topic", "pk": 1, "fields": { "subject": 1, "title": "Древность и Средневековье" } },
+  { "model": "testing.topic", "pk": 2, "fields": { "subject": 1, "title": "Новое и Новейшее время" } },
+
+  { "model": "testing.question", "pk": 10, "fields": { "topic": 1, "text": "Как называлось первое государственное образование саков?" } },
+  { "model": "testing.answer", "pk": 101, "fields": { "question": 10, "text": "Сакский племенной союз", "is_correct": true } },
+  { "model": "testing.answer", "pk": 102, "fields": { "question": 10, "text": "Тюркский каганат", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 11, "fields": { "topic": 1, "text": "В каком году образовалось Казахское ханство?" } },
+  { "model": "testing.answer", "pk": 111, "fields": { "question": 11, "text": "1465 год", "is_correct": true } },
+  { "model": "testing.answer", "pk": 112, "fields": { "question": 11, "text": "1206 год", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 12, "fields": { "topic": 1, "text": "Кто из ханов является автором свода законов «Жеты Жаргы»?" } },
+  { "model": "testing.answer", "pk": 121, "fields": { "question": 12, "text": "Тауке хан", "is_correct": true } },
+  { "model": "testing.answer", "pk": 122, "fields": { "question": 12, "text": "Абылай хан", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 13, "fields": { "topic": 1, "text": "Какое сражение 1729 года стало переломным в войне с джунгарами?" } },
+  { "model": "testing.answer", "pk": 131, "fields": { "question": 13, "text": "Аныракайская битва", "is_correct": true } },
+  { "model": "testing.answer", "pk": 132, "fields": { "question": 13, "text": "Булантинское сражение", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 14, "fields": { "topic": 2, "text": "Кто возглавил самое масштабное восстание в XIX веке (1837-1847)?" } },
+  { "model": "testing.answer", "pk": 141, "fields": { "question": 14, "text": "Кенесары Касымов", "is_correct": true } },
+  { "model": "testing.answer", "pk": 142, "fields": { "question": 14, "text": "Сырым Датов", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 15, "fields": { "topic": 2, "text": "Как называлась политическая партия казахской интеллигенции в 1917 году?" } },
+  { "model": "testing.answer", "pk": 151, "fields": { "question": 15, "text": "Алаш", "is_correct": true } },
+  { "model": "testing.answer", "pk": 152, "fields": { "question": 15, "text": "Уш-жуз", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 16, "fields": { "topic": 2, "text": "В каком году столица была перенесена из Кызылорды в Алма-Ату?" } },
+  { "model": "testing.answer", "pk": 161, "fields": { "question": 16, "text": "1929 год", "is_correct": true } },
+  { "model": "testing.answer", "pk": 162, "fields": { "question": 16, "text": "1925 год", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 17, "fields": { "topic": 2, "text": "События какого года в Алма-Ате получили название Желтоксан?" } },
+  { "model": "testing.answer", "pk": 171, "fields": { "question": 17, "text": "1986 год", "is_correct": true } },
+  { "model": "testing.answer", "pk": 172, "fields": { "question": 17, "text": "1991 год", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 18, "fields": { "topic": 2, "text": "Когда была принята Декларация о независимости РК?" } },
+  { "model": "testing.answer", "pk": 181, "fields": { "question": 18, "text": "16 декабря 1991 года", "is_correct": true } },
+  { "model": "testing.answer", "pk": 182, "fields": { "question": 18, "text": "25 октября 1990 года", "is_correct": false } },
+
+  { "model": "testing.question", "pk": 19, "fields": { "topic": 2, "text": "В каком году в Казахстане была введена валюта тенге?" } },
+  { "model": "testing.answer", "pk": 191, "fields": { "question": 19, "text": "1993 год", "is_correct": true } },
+  { "model": "testing.answer", "pk": 192, "fields": { "question": 19, "text": "1995 год", "is_correct": false } }
+]
